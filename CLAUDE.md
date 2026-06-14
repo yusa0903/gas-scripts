@@ -2,5 +2,5 @@
 
 ## ルール
 
-- コードを改定するたびに GitHub にコミットすること
+- コードを改定するたびに GitHub にコミット＆プッシュすること
 - コミット先: https://github.com/yusa0903/gas-scripts.git
